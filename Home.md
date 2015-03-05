@@ -6,7 +6,7 @@ Welcome to the SiegeOfZubrowka wiki!
 > 1. INTRODUCTION
 > 2. DOG ASCII ART
 
-Here we share and update on how everything is going on in the game! Here you can find almost everything in Siege of Zubrowka, from skins to mechanics, everything is here!
+1. Here we share and update on how everything is going on in the game! Here you can find almost everything in Siege of Zubrowka, from skins to mechanics, everything is here!
 
 **NOTE: Siege of Zubrowka is still under heavy development, and so is the wiki, thank you.**
 
