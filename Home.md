@@ -51,3 +51,9 @@ This Wiki is open to changes from anyone, signed in or not. Please feel free to 
 * **TEXTURES**        Matthijs
 * **SOUNDS**          Joep, Auke, Dimitri, Jeroen en Matthijs
 
+
+
+
+
+handler shizzle http://developer.android.com/reference/android/os/Handler.html
+http://www.mopri.de/2010/timertask-bad-do-it-the-android-way-use-a-handler/
