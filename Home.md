@@ -5,6 +5,7 @@ Welcome to the SiegeOfZubrowka wiki!
 
 > 1. INTRODUCTION
 > 2. DOG ASCII ART
+> 3. DECISIONS 
 
 1. Here we share and update on how everything is going on in the game! Here you can find almost everything in Siege of Zubrowka, from skins to mechanics, everything is here!
 
@@ -34,3 +35,5 @@ This Wiki is open to changes from anyone, signed in or not. Please feel free to 
    ░░░░▀▄▒▒▒▒▒▒▒▒▒▒▄▄▄▀▒▒▒▒▄▀░░░
    ░░░░░░▀▄▄▄▄▄▄▀▀▀▒▒▒▒▒▄▄▀░░░░░
    ░░░░░░░░░▒▒▒▒▒▒▒▒▒▒▀▀░░░░░░░░
+
+3. DECISION 1: The game board is (min) 1 or (max) 2 rows bigger than displayed.
