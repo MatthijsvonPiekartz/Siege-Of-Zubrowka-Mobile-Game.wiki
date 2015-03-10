@@ -55,5 +55,6 @@ This Wiki is open to changes from anyone, signed in or not. Please feel free to 
 
 
 
-handler shizzle http://developer.android.com/reference/android/os/Handler.html
-http://www.mopri.de/2010/timertask-bad-do-it-the-android-way-use-a-handler/
+Handler informatie voor Joep: http://developer.android.com/reference/android/os/Handler.html
+http://www.mopri.de/2010/timertask-bad-do-it-the-android-way-use-a-handler/ (aanpassing door Jeroen) 
+_EDIT 10/03: Handler gaat vervangen worden door timers. _
