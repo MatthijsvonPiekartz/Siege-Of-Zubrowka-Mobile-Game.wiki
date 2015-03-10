@@ -45,7 +45,7 @@ This Wiki is open to changes from anyone, signed in or not. Please feel free to 
 * **SHOOTING**        Matthijs
 * **ENEMY SPAWNING**  Jeroen
 * **ENEMY MOVEMENT**  Joep
-* **POINT SYSTEM**    <open?
+* **POINT SYSTEM**    Auke
 * **END GAME SITUATION** Auke
 * **AMOUNT OF ENEMIES**  Joep
 * **TEXTURES**        Matthijs
