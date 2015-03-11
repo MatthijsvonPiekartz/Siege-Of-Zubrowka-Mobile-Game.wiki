@@ -43,7 +43,7 @@ This Wiki is open to changes from anyone, signed in or not. Please feel free to 
 
 * **PLAYER MOVEMENT** Joep & Auke
 * **SHOOTING**        Matthijs
-* **ENEMY SPAWNING**  Jeroen
+* **ENEMY SPAWNING**  Jeroen 
 * **ENEMY MOVEMENT**  Joep
 * **POINT SYSTEM**    Auke
 * **END GAME SITUATION** Auke
