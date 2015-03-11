@@ -39,6 +39,7 @@ This Wiki is open to changes from anyone, signed in or not. Please feel free to 
 
 3. DECISION 1: The game board is (min) 1 or (max) 2 rows bigger than displayed. 
    EVENT 1:    Dimitri left the team. (09/03/2015)
+   DECISION: The amount of enemies day 1 will be a high amount of enemies. Day 2 will only have a few to fuck with the player. Day 3 will have double the amount day 1 had. 
 
 4. SPRINT 1 - Userstories
 
