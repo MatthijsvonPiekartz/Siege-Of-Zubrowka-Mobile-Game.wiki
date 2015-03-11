@@ -38,6 +38,7 @@ This Wiki is open to changes from anyone, signed in or not. Please feel free to 
    ░░░░░░░░░▒▒▒▒▒▒▒▒▒▒▀▀░░░░░░░░
 
 3. DECISION 1: The game board is (min) 1 or (max) 2 rows bigger than displayed. 
+   EVENT 1:    Dimitri left the team. (09/03/2015)
 
 4. SPRINT 1 - Userstories
 
