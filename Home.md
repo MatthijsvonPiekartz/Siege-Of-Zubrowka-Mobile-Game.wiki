@@ -54,3 +54,31 @@ This Wiki is open to changes from anyone, signed in or not. Please feel free to 
 * **SOUNDS**          Auke */ bron: http://www.findsounds.com/
 
 5. SPRINT 2 - 
+
+Spring Backlog -
+* **LEVELS**       Joep 
+* **WEAPONS**      Joep
+* **NPC ALLIES**  Matthijs
+* **POWER-UPS** <open>
+* **CUTSCENES** <open>
+* **MUSIC** Matthijs
+* **SHOP**  Joep
+* **STORYLINE** Jeroen
+
+Product Backlog - 
+* **WEAPON SKINS* <open>
+* **EXPANSIONS* <open>
+* **WEAPON UPGRADES* <open>
+
+
+
+
+
+
+
+
+
+
+
+
+USERSTORIES SPRINT DEVELOPER STATUS
