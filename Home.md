@@ -51,13 +51,6 @@ This Wiki is open to changes from anyone, signed in or not. Please feel free to 
 * **END GAME SITUATION** Auke
 * **AMOUNT OF ENEMIES**  Joep
 * **TEXTURES**        Matthijs
-* **SOUNDS**          Joep, Auke, Jeroen en Matthijs
-zie: http://www.findsounds.com/
+* **SOUNDS**          Auke */ bron: http://www.findsounds.com/
 
-
-
-
-Handler informatie voor Joep: http://developer.android.com/reference/android/os/Handler.html
-http://www.mopri.de/2010/timertask-bad-do-it-the-android-way-use-a-handler/ (aanpassing door Jeroen) 
-_ EDIT 10/03: Handler gaat vervangen worden door timers. _
-
+5. SPRINT 2 - 
