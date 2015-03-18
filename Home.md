@@ -64,6 +64,10 @@ Spring Backlog -
 * **MUSIC** Matthijs
 * **SHOP**  Joep
 * **STORYLINE** Jeroen
+* **SHOOTING ANIMATIONS** Matthijs
+* **STARTING SCREEN**<open>
+* **SAVING SYSTEM** <open>
+* **CODE CLEANING** Joep en Jeroen
 
 Product Backlog - 
 * **WEAPON SKINS* <open>
