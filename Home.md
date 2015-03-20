@@ -43,35 +43,36 @@ This Wiki is open to changes from anyone, signed in or not. Please feel free to 
 
 4. SPRINT 1 - Userstories
 
-* **PLAYER MOVEMENT** Joep & Auke
-* **SHOOTING**        Matthijs
-* **ENEMY SPAWNING**  Jeroen 
-* **ENEMY MOVEMENT**  Joep
-* **POINT SYSTEM**    Auke
+* **PLAYER MOVEMENT**    Joep & Auke
+* **SHOOTING**           Matthijs
+* **ENEMY SPAWNING**     Jeroen 
+* **ENEMY MOVEMENT**     Joep
+* **POINT SYSTEM**       Auke
 * **END GAME SITUATION** Auke
 * **AMOUNT OF ENEMIES**  Joep
-* **TEXTURES**        Matthijs
-* **SOUNDS**          Auke */ bron: http://www.findsounds.com/
+* **TEXTURES**           Matthijs
+* **SOUNDS**             Auke */ bron: http://www.findsounds.com/
+* **PRESENTATION**       Matthijs
 
 5. SPRINT 2 - 
 
 Spring Backlog -
-* **LEVELS**       Joep 
-* **WEAPONS**      Joep
-* **NPC ALLIES**  Matthijs
-* **POWER-UPS** <open>
-* **CUTSCENES** <open>
-* **MUSIC** Matthijs
-* **SHOP**  Joep
-* **STORYLINE** Jeroen
-* **SHOOTING ANIMATIONS** Matthijs
-* **STARTING SCREEN**<open>
-* **SAVING SYSTEM** <open>
-* **CODE CLEANING** Joep en Jeroen
+* **LEVELS**            Joep 
+* **WEAPONS**           Joep
+* **NPC ALLIES**        Matthijs
+* **POWER-UPS**         Jeroen
+* **CUTSCENES**         <open>
+* **MUSIC**             Matthijs
+* **SHOP**              Joep
+* **STORYLINE**         Jeroen
+* **SHOOTING ADVANCED** Matthijs
+* **STARTING SCREEN**   Auke
+* **SAVING SYSTEM**     Auke
+* **CODE CLEANING**     Joep en Jeroen
 
 Product Backlog - 
-* **WEAPON SKINS* <open>
-* **EXPANSIONS* <open>
+* **WEAPON SKINS*    <open>
+* **EXPANSIONS*      <open>
 * **WEAPON UPGRADES* <open>
 
 
