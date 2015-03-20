@@ -70,7 +70,7 @@ Spring Backlog
 * **SAVING SYSTEM**     Auke
 * **CODE CLEANING**     Joep en Jeroen
 
-Product Backlog - 
+Product Backlog
 * **WEAPON SKINS*    <open>
 * **EXPANSIONS*      <open>
 * **WEAPON UPGRADES* <open>
@@ -85,5 +85,3 @@ Product Backlog -
 
 
 
-
-USERSTORIES SPRINT DEVELOPER STATUS
