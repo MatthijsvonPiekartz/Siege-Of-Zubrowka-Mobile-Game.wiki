@@ -54,9 +54,9 @@ This Wiki is open to changes from anyone, signed in or not. Please feel free to 
 * **SOUNDS**             Auke */ bron: http://www.findsounds.com/
 * **PRESENTATION**       Matthijs
 
-5. SPRINT 2 - 
+5. SPRINT 2 
 
-Spring Backlog -
+Spring Backlog 
 * **LEVELS**            Joep 
 * **WEAPONS**           Joep
 * **NPC ALLIES**        Matthijs
