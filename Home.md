@@ -85,3 +85,4 @@ Product Backlog
 
 
 
+http://stackoverflow.com/questions/13974661/runonuithread-vs-looper-getmainlooper-post-in-android
