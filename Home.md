@@ -51,7 +51,7 @@ This Wiki is open to changes from anyone, signed in or not. Please feel free to 
 * **END GAME SITUATION** Auke
 * **AMOUNT OF ENEMIES**  Joep
 * **TEXTURES**           Matthijs
-* **SOUNDS**             Auke */ bron: http://www.findsounds.com/
+* **SOUNDS**             Auke bron: http://www.findsounds.com/
 * **PRESENTATION**       Matthijs
 
 5. SPRINT 2 
