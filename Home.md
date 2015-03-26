@@ -61,7 +61,7 @@ Spring Backlog
 * **WEAPONS**           Joep
 * **NPC ALLIES**        Matthijs
 * **POWER-UPS**         Jeroen
-* **CUTSCENES**         <open>
+* **CUTSCENES**         Jeroen
 * **MUSIC**             Matthijs
 * **SHOP**              Joep
 * **STORYLINE**         Jeroen
