@@ -76,14 +76,5 @@ Product Backlog
 * **WEAPON UPGRADES* <open>
 
 
-
-
-**to-do lijstje week na pasen:**
-- finish je userstories _! 
-- documentatie updaten
-- uren bijwerken
-- presentatie maken
-- project en systeem dossier
-
-
+Link:
 http://stackoverflow.com/questions/13974661/runonuithread-vs-looper-getmainlooper-post-in-android
