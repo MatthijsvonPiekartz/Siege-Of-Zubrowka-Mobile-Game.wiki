@@ -63,7 +63,7 @@ Spring Backlog
 * **POWER-UPS**         Jeroen
 * **CUTSCENES**         Jeroen
 * **MUSIC**             Matthijs
-* **SHOP**              Joep
+* **SHOP**              Auke
 * **STORYLINE**         Jeroen
 * **SHOOTING ADVANCED** Matthijs
 * **STARTING SCREEN**   Auke
