@@ -78,7 +78,7 @@ Product Backlog
 
 
 
-* **to-do lijstje week na pasen:*
+**to-do lijstje week na pasen:**
 - finish je userstories _! 
 - documentatie updaten
 - uren bijwerken
