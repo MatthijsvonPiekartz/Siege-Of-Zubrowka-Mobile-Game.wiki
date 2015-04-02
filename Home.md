@@ -78,11 +78,11 @@ Product Backlog
 
 
 
-
-
-
-
-
+* **to-do lijstje week na pasen:*
+- finish je userstories _! 
+- documentatie updaten
+- uren bijwerken
+- presentatie maken
 
 
 http://stackoverflow.com/questions/13974661/runonuithread-vs-looper-getmainlooper-post-in-android
