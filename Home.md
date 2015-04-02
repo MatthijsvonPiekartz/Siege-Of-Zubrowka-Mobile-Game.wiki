@@ -83,6 +83,7 @@ Product Backlog
 - documentatie updaten
 - uren bijwerken
 - presentatie maken
+- project en systeem dossier
 
 
 http://stackoverflow.com/questions/13974661/runonuithread-vs-looper-getmainlooper-post-in-android
