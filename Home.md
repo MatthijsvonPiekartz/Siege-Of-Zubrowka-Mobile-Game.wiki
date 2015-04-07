@@ -65,7 +65,7 @@ Spring Backlog
 * **MUSIC**             Matthijs
 * **SHOP**              Auke
 * **STORYLINE**         Jeroen
-* **SHOOTING ADVANCED** Matthijs
+* **SHOOTING ADVANCED** Matthijs < Auke did this 
 * **STARTING SCREEN**   Auke
 * **SAVING SYSTEM**     Auke
 * **CODE CLEANING**     Joep en Jeroen
